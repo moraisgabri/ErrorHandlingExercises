@@ -1,0 +1,14 @@
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\bin\Debug\net10.0\ErrorHandling1.exe
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\bin\Debug\net10.0\ErrorHandling1.deps.json
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\bin\Debug\net10.0\ErrorHandling1.runtimeconfig.json
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\bin\Debug\net10.0\ErrorHandling1.dll
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\bin\Debug\net10.0\ErrorHandling1.pdb
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.AssemblyInfoInputs.cache
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.AssemblyInfo.cs
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.csproj.CoreCompileInputs.cache
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.dll
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\refint\ErrorHandling1.dll
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.pdb
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ErrorHandling1.genruntimeconfig.cache
+C:\Users\Zega\RiderProjects\ErrorHandling1\ErrorHandling1\obj\Debug\net10.0\ref\ErrorHandling1.dll
